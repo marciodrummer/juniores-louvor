@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Escala de Louvor - Dezembro 2026</title>
+<title>Escala de Louvor - Janeiro 2027</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
     :root {
@@ -89,27 +89,25 @@
 
 <header>
     <div class="header-badge">🎵 Ministério de Louvor Juniores</div>
-    <h1>Escala de Louvor<br>Dezembro 2026</h1>
+    <h1>Escala de Louvor<br>Janeiro 2027</h1>
     <p>Adoração · Música · Célula · Culto</p>
     <div class="emoji-row">🎶 ✝️ 🎸 🥁 🎹</div>
 </header>
 
 <div class="stats">
     <div class="stat total">
-        <div class="num" id="statTotal">12</div>
+        <div class="num" id="statTotal">14</div>
         <div class="lbl">Eventos</div>
     </div>
     <div class="stat confirmados">
-        <div class="num" id="statConfirmados">11</div>
+        <div class="num" id="statConfirmados">4</div>
         <div class="lbl">Confirmados</div>
     </div>
     <div class="stat pendentes">
-        <div class="num" id="statPendentes">1</div>
+        <div class="num" id="statPendentes">10</div>
         <div class="lbl">A confirmar</div>
     </div>
 </div>
-
-<div class="note-box">🎄 20/12 — sem culto Juniores à noite: Musical de Natal nos Adultos às 17h45.</div>
 
 <main id="mainList"></main>
 
@@ -119,18 +117,20 @@
 
 <script>
     const escala = [
-        { data: '20261202', dia: '02/12', diaSemana: 'Quarta', hora: '19:30', tipo: 'Célula', lider: 'Vivi e equipe', classe: 'celula', status: 'confirmado' },
-        { data: '20261206', dia: '06/12', diaSemana: 'Domingo', hora: '10:00', tipo: 'Manhã', lider: 'Tom e equipe', classe: 'manha', status: 'confirmado' },
-        { data: '20261206', dia: '06/12', diaSemana: 'Domingo', hora: '17:45', tipo: 'Noite', lider: 'Igor', classe: 'noite', status: 'confirmado' },
-        { data: '20261209', dia: '09/12', diaSemana: 'Quarta', hora: '19:30', tipo: 'Célula', lider: 'Rone e equipe', classe: 'celula', status: 'confirmado' },
-        { data: '20261213', dia: '13/12', diaSemana: 'Domingo', hora: '10:00', tipo: 'Manhã', lider: 'Eliseu e equipe', classe: 'manha', status: 'confirmado' },
-        { data: '20261213', dia: '13/12', diaSemana: 'Domingo', hora: '17:45', tipo: 'Noite', lider: 'Tom e equipe', classe: 'noite', status: 'confirmado' },
-        { data: '20261216', dia: '16/12', diaSemana: 'Quarta', hora: '19:30', tipo: 'Célula', lider: 'Vivi e equipe', classe: 'celula', status: 'confirmado' },
-        { data: '20261220', dia: '20/12', diaSemana: 'Domingo', hora: '10:00', tipo: 'Manhã', lider: 'Eliseu e equipe', classe: 'manha', status: 'confirmado' },
-        { data: '20261223', dia: '23/12', diaSemana: 'Quarta', hora: '19:30', tipo: 'Célula', lider: 'Rone e equipe', classe: 'celula', status: 'confirmado' },
-        { data: '20261227', dia: '27/12', diaSemana: 'Domingo', hora: '10:00', tipo: 'Manhã', lider: 'Tom e equipe', classe: 'manha', status: 'confirmado' },
-        { data: '20261227', dia: '27/12', diaSemana: 'Domingo', hora: '17:45', tipo: 'Noite', lider: 'Wanderson e equipe', classe: 'noite', status: 'confirmado' },
-        { data: '20261230', dia: '30/12', diaSemana: 'Quarta', hora: '19:30', tipo: 'Célula', lider: 'Vivi e equipe', classe: 'celula', status: 'confirmado' }
+        { data: '20270103', dia: '03/01', diaSemana: 'Domingo', hora: '10:00', tipo: 'Manhã', lider: 'José Euclides e equipe', classe: 'manha', status: 'pendente' },
+        { data: '20270103', dia: '03/01', diaSemana: 'Domingo', hora: '17:45', tipo: 'Noite', lider: 'Igor', classe: 'noite', status: 'pendente' },
+        { data: '20270106', dia: '06/01', diaSemana: 'Quarta', hora: '19:30', tipo: 'Célula', lider: 'Rone e equipe', classe: 'celula', status: 'confirmado' },
+        { data: '20270110', dia: '10/01', diaSemana: 'Domingo', hora: '10:00', tipo: 'Manhã', lider: 'Tom e equipe', classe: 'manha', status: 'pendente' },
+        { data: '20270110', dia: '10/01', diaSemana: 'Domingo', hora: '17:45', tipo: 'Noite', lider: 'Erinaldo', classe: 'noite', status: 'pendente' },
+        { data: '20270113', dia: '13/01', diaSemana: 'Quarta', hora: '19:30', tipo: 'Célula', lider: 'Vivi e equipe', classe: 'celula', status: 'confirmado' },
+        { data: '20270117', dia: '17/01', diaSemana: 'Domingo', hora: '10:00', tipo: 'Manhã', lider: 'Eliseu e equipe', classe: 'manha', status: 'pendente' },
+        { data: '20270117', dia: '17/01', diaSemana: 'Domingo', hora: '17:45', tipo: 'Noite', lider: 'Wanderson e equipe', classe: 'noite', status: 'pendente' },
+        { data: '20270120', dia: '20/01', diaSemana: 'Quarta', hora: '19:30', tipo: 'Célula', lider: 'Rone e equipe', classe: 'celula', status: 'confirmado' },
+        { data: '20270124', dia: '24/01', diaSemana: 'Domingo', hora: '10:00', tipo: 'Manhã', lider: 'José Euclides e equipe', classe: 'manha', status: 'pendente' },
+        { data: '20270124', dia: '24/01', diaSemana: 'Domingo', hora: '17:45', tipo: 'Noite', lider: 'Igor', classe: 'noite', status: 'pendente' },
+        { data: '20270127', dia: '27/01', diaSemana: 'Quarta', hora: '19:30', tipo: 'Célula', lider: 'Vivi e equipe', classe: 'celula', status: 'confirmado' },
+        { data: '20270131', dia: '31/01', diaSemana: 'Domingo', hora: '10:00', tipo: 'Manhã', lider: 'Tom e equipe', classe: 'manha', status: 'pendente' },
+        { data: '20270131', dia: '31/01', diaSemana: 'Domingo', hora: '17:45', tipo: 'Noite', lider: 'Wanderson e equipe', classe: 'noite', status: 'pendente' }
     ];
 
     function createAgendaLink(item) {
